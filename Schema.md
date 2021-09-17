@@ -51,4 +51,12 @@
 | `title`         | string        | not null              |
 | `user_id`       | integer       | not null, indexed     |
 
+## Playlist Tracks
+
+| **Column Name** | **Data Type** | **Details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `playlist_id`   | integer       | not null, indexed     |
+| `track_id`      | integer       | not null, indexed     |
+
 
