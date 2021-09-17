@@ -10,15 +10,21 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
+index on `username, unique: true`
+index on `email, unique: true`
+index on `session_token, unique: true`
+
 ## Artists
 
 | **Column Name** | **Data Type** | **Details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
-| `artist_name`   | string        | not null              |
+| `artist_name`   | string        | not null, indexed     |
 | `bio`           | text          | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
+
+index on `artist_name`
 
 ## Albums
 
@@ -30,6 +36,8 @@
 | `year_released` | integer       | not null              |
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
+
+`artist_id` references artists
 
 ## Tracks
 
@@ -43,6 +51,9 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
+`artist_id` references artists
+`album_id` references albums
+
 ## Playlists
 
 | **Column Name** | **Data Type** | **Details**           |
@@ -50,6 +61,8 @@
 | `id`            | integer       | not null, primary key |
 | `title`         | string        | not null              |
 | `user_id`       | integer       | not null, indexed     |
+
+`user_id` references users
 
 ## Playlist Tracks
 
@@ -59,12 +72,18 @@
 | `playlist_id`   | integer       | not null, indexed     |
 | `track_id`      | integer       | not null, indexed     |
 
+`playlist_id` references playlists
+`track_id` references tracks
+index on `[:playlist_id, :track_id], unique: true`
+
 ## Genres
 
 | **Column Name** | **Data Type** | **Details**               |
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
 | `title`         | string        | not null, indexed, unique |
+
+index on `title, unique: true`
 
 ## Genre Tracks
 
@@ -74,6 +93,9 @@
 | `genre_id`      | integer       | not null, indexed     |
 | `track_id`      | integer       | not null, indexed     |
 
+`genre_id` references genres
+`track_id` references tracks
+
 ## Follows
 
 | **Column Name** | **Data Type** | **Details**           |
@@ -81,6 +103,10 @@
 | `id`            | integer       | not null, primary key |
 | `artist_id`     | integer       | not null, indexed     |
 | `user_id`       | integer       | not null, indexed     |
+
+`artist_id` references artists
+`user_id` references users
+index on `[:artist_id, :user_id], unique: true`
 
 ## Album Likes
 
@@ -90,6 +116,10 @@
 | `album_id`      | integer       | not null, indexed     |
 | `user_id`       | integer       | not null, indexed     |
 
+`album_id` references albums
+`user_id` references users
+index on `[:album_id, :user_id], unique: true`
+
 ## Track Likes
 
 | **Column Name** | **Data Type** | **Details**           |
@@ -97,3 +127,7 @@
 | `id`            | integer       | not null, primary key |
 | `track_id`      | integer       | not null, indexed     |
 | `user_id`       | integer       | not null, indexed     |
+
+`track_id` references tracks
+`user_id` references users
+index on `[:track_id, :user_id], unique: true`
