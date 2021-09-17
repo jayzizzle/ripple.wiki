@@ -1,4 +1,4 @@
-## # MVP List
+## MVP List
 
 Ripple, a Tidal clone, is a music application that allows users to stream songs, create their own playlists, like songs/albums, and follow their favorite artists.
 
