@@ -74,4 +74,26 @@
 | `genre_id`      | integer       | not null, indexed     |
 | `track_id`      | integer       | not null, indexed     |
 
+## Follows
 
+| **Column Name** | **Data Type** | **Details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `artist_id`     | integer       | not null, indexed     |
+| `user_id`       | integer       | not null, indexed     |
+
+## Album Likes
+
+| **Column Name** | **Data Type** | **Details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `album_id`      | integer       | not null, indexed     |
+| `user_id`       | integer       | not null, indexed     |
+
+## Track Likes
+
+| **Column Name** | **Data Type** | **Details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `track_id`      | integer       | not null, indexed     |
+| `user_id`       | integer       | not null, indexed     |
