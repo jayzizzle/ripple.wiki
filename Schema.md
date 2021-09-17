@@ -10,9 +10,9 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-index on `username, unique: true`
-index on `email, unique: true`
-index on `session_token, unique: true`
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ## Artists
 
@@ -24,7 +24,7 @@ index on `session_token, unique: true`
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
-index on `artist_name`
+* index on `artist_name`
 
 ## Albums
 
@@ -37,7 +37,7 @@ index on `artist_name`
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
-`artist_id` references artists
+* `artist_id` references artists
 
 ## Tracks
 
@@ -51,8 +51,8 @@ index on `artist_name`
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
-`artist_id` references artists
-`album_id` references albums
+* `artist_id` references artists
+* `album_id` references albums
 
 ## Playlists
 
@@ -72,9 +72,9 @@ index on `artist_name`
 | `playlist_id`   | integer       | not null, indexed     |
 | `track_id`      | integer       | not null, indexed     |
 
-`playlist_id` references playlists
-`track_id` references tracks
-index on `[:playlist_id, :track_id], unique: true`
+* `playlist_id` references playlists
+* `track_id` references tracks
+* index on `[:playlist_id, :track_id], unique: true`
 
 ## Genres
 
@@ -83,7 +83,7 @@ index on `[:playlist_id, :track_id], unique: true`
 | `id`            | integer       | not null, primary key     |
 | `title`         | string        | not null, indexed, unique |
 
-index on `title, unique: true`
+* index on `title, unique: true`
 
 ## Genre Tracks
 
@@ -93,8 +93,8 @@ index on `title, unique: true`
 | `genre_id`      | integer       | not null, indexed     |
 | `track_id`      | integer       | not null, indexed     |
 
-`genre_id` references genres
-`track_id` references tracks
+* `genre_id` references genres
+* `track_id` references tracks
 
 ## Follows
 
@@ -104,9 +104,9 @@ index on `title, unique: true`
 | `artist_id`     | integer       | not null, indexed     |
 | `user_id`       | integer       | not null, indexed     |
 
-`artist_id` references artists
-`user_id` references users
-index on `[:artist_id, :user_id], unique: true`
+* `artist_id` references artists
+* `user_id` references users
+* index on `[:artist_id, :user_id], unique: true`
 
 ## Album Likes
 
@@ -116,9 +116,9 @@ index on `[:artist_id, :user_id], unique: true`
 | `album_id`      | integer       | not null, indexed     |
 | `user_id`       | integer       | not null, indexed     |
 
-`album_id` references albums
-`user_id` references users
-index on `[:album_id, :user_id], unique: true`
+* `album_id` references albums
+* `user_id` references users
+* index on `[:album_id, :user_id], unique: true`
 
 ## Track Likes
 
@@ -128,6 +128,6 @@ index on `[:album_id, :user_id], unique: true`
 | `track_id`      | integer       | not null, indexed     |
 | `user_id`       | integer       | not null, indexed     |
 
-`track_id` references tracks
-`user_id` references users
-index on `[:track_id, :user_id], unique: true`
+* `track_id` references tracks
+* `user_id` references users
+* index on `[:track_id, :user_id], unique: true`
