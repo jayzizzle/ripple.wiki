@@ -12,11 +12,11 @@
 
 ## Artists
 
-| **Column Name** | **Data Type** | **Details**               |
-|-----------------|---------------|---------------------------|
-| `id`            | integer       | not null, primary key     |
-| `artist_name`   | string        | not null, indexed, unique |
-| `bio`           | text          | not null, indexed, unique |
-| `created_at`    | datetime      | not null                  |
-| `updated_at`    | datetime      | not null                  |
+| **Column Name** | **Data Type** | **Details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `artist_name`   | string        | not null              |
+| `bio`           | text          | not null              |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
 
