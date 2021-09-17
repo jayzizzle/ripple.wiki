@@ -59,4 +59,19 @@
 | `playlist_id`   | integer       | not null, indexed     |
 | `track_id`      | integer       | not null, indexed     |
 
+## Genres
+
+| **Column Name** | **Data Type** | **Details**               |
+|-----------------|---------------|---------------------------|
+| `id`            | integer       | not null, primary key     |
+| `title`         | string        | not null, indexed, unique |
+
+## Genre Tracks
+
+| **Column Name** | **Data Type** | **Details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `genre_id`      | integer       | not null, indexed     |
+| `track_id`      | integer       | not null, indexed     |
+
 
