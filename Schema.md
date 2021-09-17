@@ -20,3 +20,17 @@
 | `created_at`    | datetime      | not null              |
 | `updated_at`    | datetime      | not null              |
 
+## Albums
+
+| **Column Name** | **Data Type** | **Details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `title`         | string        | not null              |
+| `artist_id`     | integer       | not null, indexed     |
+| `year_released` | integer       | not null              |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
+
+
+
+
