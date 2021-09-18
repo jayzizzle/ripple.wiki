@@ -16,7 +16,7 @@
         id: 32,
         artist_name: 'Tinashe'
       } 
-    }
+    },
     albums: {
       12: {
         id: 12,
