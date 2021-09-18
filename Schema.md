@@ -41,16 +41,17 @@
 
 ## Tracks
 
-| **Column Name** | **Data Type** | **Details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `title`         | string        | not null              |
-| `artist_id`     | integer       | not null, indexed     |
-| `album_id`      | integer       | not null, indexed     |
-| `track_num`     | integer       | not null              |
-| `duration_secs` | integer       | not null              |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **Column Name** | **Data Type** | **Details**             |
+|-----------------|---------------|-------------------------|
+| `id`            | integer       | not null, primary key   |
+| `title`         | string        | not null                |
+| `artist_id`     | integer       | not null, indexed       |
+| `album_id`      | integer       | not null, indexed       |
+| `track_num`     | integer       | not null                |
+| `duration_secs` | integer       | not null                |
+| `explicit`      | boolean       | not null, default false |
+| `created_at`    | datetime      | not null                |
+| `updated_at`    | datetime      | not null                |
 
 * `artist_id` references artists
 * `album_id` references albums
