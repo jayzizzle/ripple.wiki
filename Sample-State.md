@@ -20,8 +20,7 @@
     albums: {
       12: {
         id: 12,
-        title: 'Graduation',
-        albums.tracks = []
+        title: 'Graduation'
       }
     },
     playlists: {
