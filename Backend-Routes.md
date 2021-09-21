@@ -7,6 +7,9 @@
 * `GET /api/users` - returns the user's playlists, followed artists, and liked albums/tracks
 * `POST /api/users` - sign up
 
+### `playlists`
+* `GET /api/playlists` - return playlists
+
 ### `albums`
 * `GET /api/albums` - return albums
 
