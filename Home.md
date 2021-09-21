@@ -1,5 +1,7 @@
 # Ripple Design Documents
 
+Welcome to the Ripple Wiki. Ripple is a clone of the music streaming app, Tidal.
+
 [Ripple Live](https://github.com/jayzizzle/ripple/wiki/)
 
 * [MVP List](https://github.com/jayzizzle/ripple/wiki/MVP-List)
