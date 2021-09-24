@@ -1,4 +1,4 @@
-## Users
+## `Users`
 
 | **`Column Name`**   | **`Data Type`** | **`Details`**               |
 |-------------------|---------------|---------------------------|
@@ -14,7 +14,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Artists
+## `Artists`
 
 | **`Column Name`** | **`Data Type`** | **`Details`**           |
 |-----------------|---------------|-----------------------|
@@ -26,7 +26,7 @@
 
 * index on `artist_name`
 
-## Albums
+## `Albums`
 
 | **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
@@ -40,7 +40,7 @@
 
 * `artist_id` references artists
 
-## Tracks
+## `Tracks`
 
 | **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
@@ -57,7 +57,7 @@
 * `artist_id` references artists
 * `album_id` references albums
 
-## Playlists
+## `Playlists`
 
 | **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
@@ -67,7 +67,7 @@
 
 `user_id` references users
 
-## Playlist Tracks
+## `Playlist Tracks`
 
 | **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
@@ -79,7 +79,7 @@
 * `track_id` references tracks
 * index on `[:playlist_id, :track_id], unique: true`
 
-## Genres
+## `Genres`
 
 | **`Column Name`** | **`Data Type`** | **`Details`**               |
 |-----------------|---------------|---------------------------|
@@ -88,7 +88,7 @@
 
 * index on `title, unique: true`
 
-## Genre Tracks
+## `Genre Tracks`
 
 | **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
@@ -99,7 +99,7 @@
 * `genre_id` references genres
 * `track_id` references tracks
 
-## Follows
+## `Follows`
 
 | **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
@@ -111,7 +111,7 @@
 * `user_id` references users
 * index on `[:artist_id, :user_id], unique: true`
 
-## Album Likes
+## `Album Likes`
 
 | **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
@@ -123,7 +123,7 @@
 * `user_id` references users
 * index on `[:album_id, :user_id], unique: true`
 
-## Track Likes
+## `Track Likes`
 
 | **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
