@@ -6,9 +6,15 @@
 ### `users`
 * `GET /api/users` - returns the user's playlists, followed artists, and liked albums/tracks
 * `POST /api/users` - sign up
+* `PATCH /api/users/userId` - update user info
+
+
 
 ### `playlists`
 * `GET /api/playlists` - return playlists
+* `POST /api/playlists` - create new playlists
+* `UPDATE /api/playlists/playlistId` - edit playlists
+* `DELETE /api/playlists/playlistId` - remove playlists
 
 ### `albums`
 * `GET /api/albums` - return albums
