@@ -10,11 +10,11 @@
     artists: {
       16: { 
         id: 16, 
-        artist_name: 'Jay-Z' 
+        artistName: 'Jay-Z' 
       },
       32: {
         id: 32,
-        artist_name: 'Tinashe'
+        artistName: 'Tinashe'
       } 
     },
     albums: {
@@ -32,7 +32,7 @@
     follows: {
       3: {
         id: 3,
-        artist_id: 17
+        artistId: 17
       }
     }
   },
