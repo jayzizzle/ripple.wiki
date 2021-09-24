@@ -1,6 +1,6 @@
 ## Users
 
-| **Column Name**   | **Data Type** | **Details**               |
+| **`Column Name`**   | **`Data Type`** | **`Details`**               |
 |-------------------|---------------|---------------------------|
 | `id`              | integer       | not null, primary key     |
 | `username`        | string        | not null, indexed, unique |
@@ -16,7 +16,7 @@
 
 ## Artists
 
-| **Column Name** | **Data Type** | **Details**           |
+| **`Column Name`** | **`Data Type`** | **`Details`**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
 | `artist_name`   | string        | not null, indexed     |
@@ -28,7 +28,7 @@
 
 ## Albums
 
-| **Column Name** | **Data Type** | **Details**                    |
+| **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `title`         | string        | not null                       |
@@ -42,7 +42,7 @@
 
 ## Tracks
 
-| **Column Name** | **Data Type** | **Details**                    |
+| **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `title`         | string        | not null                       |
@@ -59,7 +59,7 @@
 
 ## Playlists
 
-| **Column Name** | **Data Type** | **Details**                    |
+| **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `title`         | string        | not null                       |
@@ -69,7 +69,7 @@
 
 ## Playlist Tracks
 
-| **Column Name** | **Data Type** | **Details**                    |
+| **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `playlist_id`   | integer       | not null, indexed, foreign key |
@@ -81,7 +81,7 @@
 
 ## Genres
 
-| **Column Name** | **Data Type** | **Details**               |
+| **`Column Name`** | **`Data Type`** | **`Details`**               |
 |-----------------|---------------|---------------------------|
 | `id`            | integer       | not null, primary key     |
 | `title`         | string        | not null, indexed, unique |
@@ -90,7 +90,7 @@
 
 ## Genre Tracks
 
-| **Column Name** | **Data Type** | **Details**                    |
+| **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `genre_id`      | integer       | not null, indexed, foreign key |
@@ -101,7 +101,7 @@
 
 ## Follows
 
-| **Column Name** | **Data Type** | **Details**                    |
+| **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `artist_id`     | integer       | not null, indexed, foreign key |
@@ -113,7 +113,7 @@
 
 ## Album Likes
 
-| **Column Name** | **Data Type** | **Details**                    |
+| **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `album_id`      | integer       | not null, indexed, foreign key |
@@ -125,7 +125,7 @@
 
 ## Track Likes
 
-| **Column Name** | **Data Type** | **Details**                    |
+| **`Column Name`** | **`Data Type`** | **`Details`**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `track_id`      | integer       | not null, indexed, foreign key |
